@@ -1,4 +1,4 @@
 from mappableObject import *
 
-class portal(MappableObject):
+class Portal(MappableObject):
     pass
